@@ -549,7 +549,7 @@ video:-webkit-full-screen { object-fit: contain; }
   .marquee__track { animation: none; }
 }
 
-/* Demand planner (coming soon) */
+/* Demand planner (current role) */
 .badge--amber { background: var(--amber-soft); color: var(--amber); }
 .dot-live--amber { background: var(--amber); animation-name: liveAmber; }
 @keyframes liveAmber { 0% { box-shadow: 0 0 0 0 rgba(255, 184, 77, 0.6); } 70% { box-shadow: 0 0 0 10px rgba(255, 184, 77, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 184, 77, 0); } }
